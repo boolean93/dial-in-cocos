@@ -462,17 +462,32 @@
     "__type__": "cc.AmbientInfo",
     "_skyColorHDR": {
       "__type__": "cc.Vec4",
-      "x": 0.65,
-      "y": 0.52,
-      "z": 0.38,
-      "w": 0.88
+      "x": 0.82,
+      "y": 0.66,
+      "z": 0.48,
+      "w": 1
     },
-    "_skyIllumHDR": 32000,
+    "_skyIllumHDR": 28000,
     "_groundAlbedoHDR": {
       "__type__": "cc.Vec4",
-      "x": 0.30,
-      "y": 0.19,
-      "z": 0.11,
+      "x": 0.34,
+      "y": 0.22,
+      "z": 0.13,
+      "w": 1
+    },
+    "_skyColorLDR": {
+      "__type__": "cc.Vec4",
+      "x": 0.82,
+      "y": 0.66,
+      "z": 0.48,
+      "w": 1
+    },
+    "_skyIllumLDR": 0.9,
+    "_groundAlbedoLDR": {
+      "__type__": "cc.Vec4",
+      "x": 0.34,
+      "y": 0.22,
+      "z": 0.13,
       "w": 1
     }
   },
