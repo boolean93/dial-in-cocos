@@ -1,0 +1,1592 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "52908624-4153-4534-b52f-1f0279acdadb",
+  "files": [],
+  "subMetas": {
+    "14901": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@14901",
+      "displayName": "",
+      "id": "14901",
+      "name": "Front_Chrome_Deflector.mesh",
+      "userData": {
+        "gltfIndex": 21,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "23933": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@23933",
+      "displayName": "",
+      "id": "23933",
+      "name": "Foot_4.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "25880": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@25880",
+      "displayName": "",
+      "id": "25880",
+      "name": "Body_Lower_Tapered.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30572": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@30572",
+      "displayName": "",
+      "id": "30572",
+      "name": "球体.002.mesh",
+      "userData": {
+        "gltfIndex": 53,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43269": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@43269",
+      "displayName": "",
+      "id": "43269",
+      "name": "柱体.006.mesh",
+      "userData": {
+        "gltfIndex": 23,
+        "triangleCount": 572
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "51783": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@51783",
+      "displayName": "",
+      "id": "51783",
+      "name": "球体.007.mesh",
+      "userData": {
+        "gltfIndex": 51,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "58041": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@58041",
+      "displayName": "",
+      "id": "58041",
+      "name": "环体.mesh",
+      "userData": {
+        "gltfIndex": 25,
+        "triangleCount": 1920
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "58439": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@58439",
+      "displayName": "",
+      "id": "58439",
+      "name": "Mat_LED_Blue.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77722": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@77722",
+      "displayName": "",
+      "id": "77722",
+      "name": "Front_Stainless_Backsplash.mesh",
+      "userData": {
+        "gltfIndex": 22,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88161": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@88161",
+      "displayName": "",
+      "id": "88161",
+      "name": "Badge_LM_Rear_Curve.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 8520
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0d108": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@0d108",
+      "displayName": "",
+      "id": "0d108",
+      "name": "Badge_LM_Front_Curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 8520
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49c09": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@49c09",
+      "displayName": "",
+      "id": "49c09",
+      "name": "Body_Upper_Shroud.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ca8c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@4ca8c",
+      "displayName": "",
+      "id": "4ca8c",
+      "name": "Brew_Paddle_Bezel.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 412
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "794a6": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@794a6",
+      "displayName": "",
+      "id": "794a6",
+      "name": "Brew_Paddle_Grip.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3d89": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@f3d89",
+      "displayName": "",
+      "id": "f3d89",
+      "name": "Brew_Paddle_Stem.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bdcb8": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@bdcb8",
+      "displayName": "",
+      "id": "bdcb8",
+      "name": "Chassis_Black_Plinth.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 300
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e463e": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@e463e",
+      "displayName": "",
+      "id": "e463e",
+      "name": "Cup_Rail_Trim_L.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ce23": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@7ce23",
+      "displayName": "",
+      "id": "7ce23",
+      "name": "Cup_Rail_Trim_R.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "471d8": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@471d8",
+      "displayName": "",
+      "id": "471d8",
+      "name": "Cup_Warmer_Tray.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b066c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@b066c",
+      "displayName": "",
+      "id": "b066c",
+      "name": "Cup_Warmer_Vent_Slots.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dc5e8": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@dc5e8",
+      "displayName": "",
+      "id": "dc5e8",
+      "name": "Drip_Tray_Basin.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "be194": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@be194",
+      "displayName": "",
+      "id": "be194",
+      "name": "Drip_Tray_Body.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "92c1d": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@92c1d",
+      "displayName": "",
+      "id": "92c1d",
+      "name": "Drip_Tray_Chrome_Rim.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 512
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9a0f": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@e9a0f",
+      "displayName": "",
+      "id": "e9a0f",
+      "name": "柱体.011.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0de3e": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@0de3e",
+      "displayName": "",
+      "id": "0de3e",
+      "name": "Drip_Tray_Wire_Grate.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 1944
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b993b": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@b993b",
+      "displayName": "",
+      "id": "b993b",
+      "name": "Foot_1.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d38b": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@8d38b",
+      "displayName": "",
+      "id": "8d38b",
+      "name": "Foot_2.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f01a3": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@f01a3",
+      "displayName": "",
+      "id": "f01a3",
+      "name": "Foot_3.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9fea3": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@9fea3",
+      "displayName": "",
+      "id": "9fea3",
+      "name": "柱体.007.mesh",
+      "userData": {
+        "gltfIndex": 24,
+        "triangleCount": 572
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f882c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@f882c",
+      "displayName": "",
+      "id": "f882c",
+      "name": "环体.001.mesh",
+      "userData": {
+        "gltfIndex": 26,
+        "triangleCount": 1920
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e643c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@e643c",
+      "displayName": "",
+      "id": "e643c",
+      "name": "Gauge_Dial_Brew_Left.mesh",
+      "userData": {
+        "gltfIndex": 27,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8606": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@e8606",
+      "displayName": "",
+      "id": "e8606",
+      "name": "Gauge_Dial_Steam_Right.mesh",
+      "userData": {
+        "gltfIndex": 28,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "39c9f": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@39c9f",
+      "displayName": "",
+      "id": "39c9f",
+      "name": "Group_And_Basket.mesh",
+      "userData": {
+        "gltfIndex": 29,
+        "triangleCount": 2128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7117a": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@7117a",
+      "displayName": "",
+      "id": "7117a",
+      "name": "Group_Hood_Box.mesh",
+      "userData": {
+        "gltfIndex": 30,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ed636": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@ed636",
+      "displayName": "",
+      "id": "ed636",
+      "name": "Group_Hood_Top_Lid.mesh",
+      "userData": {
+        "gltfIndex": 31,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "83fee": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@83fee",
+      "displayName": "",
+      "id": "83fee",
+      "name": "柱体.010.mesh",
+      "userData": {
+        "gltfIndex": 32,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "abaae": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@abaae",
+      "displayName": "",
+      "id": "abaae",
+      "name": "柱体.002.mesh",
+      "userData": {
+        "gltfIndex": 33,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9688c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@9688c",
+      "displayName": "",
+      "id": "9688c",
+      "name": "柱体.004.mesh",
+      "userData": {
+        "gltfIndex": 34,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0c3d": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@b0c3d",
+      "displayName": "",
+      "id": "b0c3d",
+      "name": "Knob_Grip_HotWater_L.mesh",
+      "userData": {
+        "gltfIndex": 35,
+        "triangleCount": 1024
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e184": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@7e184",
+      "displayName": "",
+      "id": "7e184",
+      "name": "Knob_Grip_Steam_R.mesh",
+      "userData": {
+        "gltfIndex": 36,
+        "triangleCount": 1024
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d07e": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@9d07e",
+      "displayName": "",
+      "id": "9d07e",
+      "name": "柱体.003.mesh",
+      "userData": {
+        "gltfIndex": 37,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ffe37": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@ffe37",
+      "displayName": "",
+      "id": "ffe37",
+      "name": "柱体.005.mesh",
+      "userData": {
+        "gltfIndex": 38,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f532": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@1f532",
+      "displayName": "",
+      "id": "1f532",
+      "name": "柱体.001.mesh",
+      "userData": {
+        "gltfIndex": 39,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49b7c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@49b7c",
+      "displayName": "",
+      "id": "49b7c",
+      "name": "柱体.mesh",
+      "userData": {
+        "gltfIndex": 40,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3634d": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@3634d",
+      "displayName": "",
+      "id": "3634d",
+      "name": "Paddle_Rib_242.mesh",
+      "userData": {
+        "gltfIndex": 41,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08d52": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@08d52",
+      "displayName": "",
+      "id": "08d52",
+      "name": "Paddle_Rib_248.mesh",
+      "userData": {
+        "gltfIndex": 42,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ae883": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@ae883",
+      "displayName": "",
+      "id": "ae883",
+      "name": "Paddle_Rib_255.mesh",
+      "userData": {
+        "gltfIndex": 43,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ffaa3": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@ffaa3",
+      "displayName": "",
+      "id": "ffaa3",
+      "name": "Paddle_Rib_261.mesh",
+      "userData": {
+        "gltfIndex": 44,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f97c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@4f97c",
+      "displayName": "",
+      "id": "4f97c",
+      "name": "Power_Switch_Bezel.mesh",
+      "userData": {
+        "gltfIndex": 45,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3b45": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@f3b45",
+      "displayName": "",
+      "id": "f3b45",
+      "name": "Power_Switch_Rocker.mesh",
+      "userData": {
+        "gltfIndex": 46,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2eea7": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@2eea7",
+      "displayName": "",
+      "id": "2eea7",
+      "name": "球体.009.mesh",
+      "userData": {
+        "gltfIndex": 47,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7505": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@d7505",
+      "displayName": "",
+      "id": "d7505",
+      "name": "球体.010.mesh",
+      "userData": {
+        "gltfIndex": 48,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3b11": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@e3b11",
+      "displayName": "",
+      "id": "e3b11",
+      "name": "球体.005.mesh",
+      "userData": {
+        "gltfIndex": 49,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c031d": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@c031d",
+      "displayName": "",
+      "id": "c031d",
+      "name": "球体.006.mesh",
+      "userData": {
+        "gltfIndex": 50,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27eb0": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@27eb0",
+      "displayName": "",
+      "id": "27eb0",
+      "name": "球体.008.mesh",
+      "userData": {
+        "gltfIndex": 52,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7913f": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@7913f",
+      "displayName": "",
+      "id": "7913f",
+      "name": "球体.001.mesh",
+      "userData": {
+        "gltfIndex": 54,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fd26c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@fd26c",
+      "displayName": "",
+      "id": "fd26c",
+      "name": "球体.004.mesh",
+      "userData": {
+        "gltfIndex": 55,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76aef": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@76aef",
+      "displayName": "",
+      "id": "76aef",
+      "name": "球体.003.mesh",
+      "userData": {
+        "gltfIndex": 56,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0a13e": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@0a13e",
+      "displayName": "",
+      "id": "0a13e",
+      "name": "球体.mesh",
+      "userData": {
+        "gltfIndex": 57,
+        "triangleCount": 960
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3319a": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@3319a",
+      "displayName": "",
+      "id": "3319a",
+      "name": "锥体.mesh",
+      "userData": {
+        "gltfIndex": 58,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "186ae": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@186ae",
+      "displayName": "",
+      "id": "186ae",
+      "name": "Steam_Wand_Curve.mesh",
+      "userData": {
+        "gltfIndex": 59,
+        "triangleCount": 4028
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a84c": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@9a84c",
+      "displayName": "",
+      "id": "9a84c",
+      "name": "平面.mesh",
+      "userData": {
+        "gltfIndex": 60,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f260d": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@f260d",
+      "displayName": "",
+      "id": "f260d",
+      "name": "Upper_Wing_Flange_L.mesh",
+      "userData": {
+        "gltfIndex": 61,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "11ddd": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@11ddd",
+      "displayName": "",
+      "id": "11ddd",
+      "name": "Upper_Wing_Flange_R.mesh",
+      "userData": {
+        "gltfIndex": 62,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dfdad": {
+      "importer": "gltf-mesh",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@dfdad",
+      "displayName": "",
+      "id": "dfdad",
+      "name": "Water_Tank_Lid.mesh",
+      "userData": {
+        "gltfIndex": 63,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1016b": {
+      "importer": "gltf-embeded-image",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@1016b",
+      "displayName": "",
+      "id": "1016b",
+      "name": "Gauge_Coffee_18Bar.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "cf239": {
+      "importer": "gltf-embeded-image",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@cf239",
+      "displayName": "",
+      "id": "cf239",
+      "name": "Gauge_Steam_3Bar.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "52908624-4153-4534-b52f-1f0279acdadb@1016b"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "52908624-4153-4534-b52f-1f0279acdadb@cf239"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4719a": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@4719a",
+      "displayName": "",
+      "id": "4719a",
+      "name": "Mat_LM_Red.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2a0d8": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@2a0d8",
+      "displayName": "",
+      "id": "2a0d8",
+      "name": "Mat_Body_Paint.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1b1d5": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@1b1d5",
+      "displayName": "",
+      "id": "1b1d5",
+      "name": "Mat_Black_Polymer.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9601c": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@9601c",
+      "displayName": "",
+      "id": "9601c",
+      "name": "Mat_Black_Satin.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "82d84": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@82d84",
+      "displayName": "",
+      "id": "82d84",
+      "name": "Mat_Stainless_Brushed.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f6fe": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@4f6fe",
+      "displayName": "",
+      "id": "4f6fe",
+      "name": "Mat_Tray_Interior.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7bdbb": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@7bdbb",
+      "displayName": "",
+      "id": "7bdbb",
+      "name": "Mat_Chrome_Polished.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf8f0": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@cf8f0",
+      "displayName": "",
+      "id": "cf8f0",
+      "name": "Mat_Rubber_Feet.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e7a1": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@9e7a1",
+      "displayName": "",
+      "id": "9e7a1",
+      "name": "Mat_Gauge_Brew.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17dfb": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@17dfb",
+      "displayName": "",
+      "id": "17dfb",
+      "name": "Mat_Gauge_Steam.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48a86": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@48a86",
+      "displayName": "",
+      "id": "48a86",
+      "name": "Mat_LED_Red.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c49d4": {
+      "importer": "gltf-material",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@c49d4",
+      "displayName": "",
+      "id": "c49d4",
+      "name": "Mat_Studio_Floor.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce0e9": {
+      "importer": "gltf-scene",
+      "uuid": "52908624-4153-4534-b52f-1f0279acdadb@ce0e9",
+      "displayName": "",
+      "id": "ce0e9",
+      "name": "machine.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Gauge_Coffee_18Bar",
+        "uri": "52908624-4153-4534-b52f-1f0279acdadb@1016b"
+      },
+      {
+        "name": "Gauge_Steam_3Bar",
+        "uri": "52908624-4153-4534-b52f-1f0279acdadb@cf239"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "52908624-4153-4534-b52f-1f0279acdadb@0d108",
+        "52908624-4153-4534-b52f-1f0279acdadb@88161",
+        "52908624-4153-4534-b52f-1f0279acdadb@25880",
+        "52908624-4153-4534-b52f-1f0279acdadb@49c09",
+        "52908624-4153-4534-b52f-1f0279acdadb@4ca8c",
+        "52908624-4153-4534-b52f-1f0279acdadb@794a6",
+        "52908624-4153-4534-b52f-1f0279acdadb@f3d89",
+        "52908624-4153-4534-b52f-1f0279acdadb@bdcb8",
+        "52908624-4153-4534-b52f-1f0279acdadb@e463e",
+        "52908624-4153-4534-b52f-1f0279acdadb@7ce23",
+        "52908624-4153-4534-b52f-1f0279acdadb@471d8",
+        "52908624-4153-4534-b52f-1f0279acdadb@b066c",
+        "52908624-4153-4534-b52f-1f0279acdadb@dc5e8",
+        "52908624-4153-4534-b52f-1f0279acdadb@be194",
+        "52908624-4153-4534-b52f-1f0279acdadb@92c1d",
+        "52908624-4153-4534-b52f-1f0279acdadb@e9a0f",
+        "52908624-4153-4534-b52f-1f0279acdadb@0de3e",
+        "52908624-4153-4534-b52f-1f0279acdadb@b993b",
+        "52908624-4153-4534-b52f-1f0279acdadb@8d38b",
+        "52908624-4153-4534-b52f-1f0279acdadb@f01a3",
+        "52908624-4153-4534-b52f-1f0279acdadb@23933",
+        "52908624-4153-4534-b52f-1f0279acdadb@14901",
+        "52908624-4153-4534-b52f-1f0279acdadb@77722",
+        "52908624-4153-4534-b52f-1f0279acdadb@43269",
+        "52908624-4153-4534-b52f-1f0279acdadb@9fea3",
+        "52908624-4153-4534-b52f-1f0279acdadb@58041",
+        "52908624-4153-4534-b52f-1f0279acdadb@f882c",
+        "52908624-4153-4534-b52f-1f0279acdadb@e643c",
+        "52908624-4153-4534-b52f-1f0279acdadb@e8606",
+        "52908624-4153-4534-b52f-1f0279acdadb@39c9f",
+        "52908624-4153-4534-b52f-1f0279acdadb@7117a",
+        "52908624-4153-4534-b52f-1f0279acdadb@ed636",
+        "52908624-4153-4534-b52f-1f0279acdadb@83fee",
+        "52908624-4153-4534-b52f-1f0279acdadb@abaae",
+        "52908624-4153-4534-b52f-1f0279acdadb@9688c",
+        "52908624-4153-4534-b52f-1f0279acdadb@b0c3d",
+        "52908624-4153-4534-b52f-1f0279acdadb@7e184",
+        "52908624-4153-4534-b52f-1f0279acdadb@9d07e",
+        "52908624-4153-4534-b52f-1f0279acdadb@ffe37",
+        "52908624-4153-4534-b52f-1f0279acdadb@1f532",
+        "52908624-4153-4534-b52f-1f0279acdadb@49b7c",
+        "52908624-4153-4534-b52f-1f0279acdadb@3634d",
+        "52908624-4153-4534-b52f-1f0279acdadb@08d52",
+        "52908624-4153-4534-b52f-1f0279acdadb@ae883",
+        "52908624-4153-4534-b52f-1f0279acdadb@ffaa3",
+        "52908624-4153-4534-b52f-1f0279acdadb@4f97c",
+        "52908624-4153-4534-b52f-1f0279acdadb@f3b45",
+        "52908624-4153-4534-b52f-1f0279acdadb@2eea7",
+        "52908624-4153-4534-b52f-1f0279acdadb@d7505",
+        "52908624-4153-4534-b52f-1f0279acdadb@e3b11",
+        "52908624-4153-4534-b52f-1f0279acdadb@c031d",
+        "52908624-4153-4534-b52f-1f0279acdadb@51783",
+        "52908624-4153-4534-b52f-1f0279acdadb@27eb0",
+        "52908624-4153-4534-b52f-1f0279acdadb@30572",
+        "52908624-4153-4534-b52f-1f0279acdadb@7913f",
+        "52908624-4153-4534-b52f-1f0279acdadb@fd26c",
+        "52908624-4153-4534-b52f-1f0279acdadb@76aef",
+        "52908624-4153-4534-b52f-1f0279acdadb@0a13e",
+        "52908624-4153-4534-b52f-1f0279acdadb@3319a",
+        "52908624-4153-4534-b52f-1f0279acdadb@186ae",
+        "52908624-4153-4534-b52f-1f0279acdadb@9a84c",
+        "52908624-4153-4534-b52f-1f0279acdadb@f260d",
+        "52908624-4153-4534-b52f-1f0279acdadb@11ddd",
+        "52908624-4153-4534-b52f-1f0279acdadb@dfdad"
+      ],
+      "skeletons": [],
+      "textures": [
+        "52908624-4153-4534-b52f-1f0279acdadb@3effa",
+        "52908624-4153-4534-b52f-1f0279acdadb@221a5"
+      ],
+      "materials": [
+        "52908624-4153-4534-b52f-1f0279acdadb@4719a",
+        "52908624-4153-4534-b52f-1f0279acdadb@2a0d8",
+        "52908624-4153-4534-b52f-1f0279acdadb@1b1d5",
+        "52908624-4153-4534-b52f-1f0279acdadb@9601c",
+        "52908624-4153-4534-b52f-1f0279acdadb@82d84",
+        "52908624-4153-4534-b52f-1f0279acdadb@4f6fe",
+        "52908624-4153-4534-b52f-1f0279acdadb@7bdbb",
+        "52908624-4153-4534-b52f-1f0279acdadb@cf8f0",
+        "52908624-4153-4534-b52f-1f0279acdadb@9e7a1",
+        "52908624-4153-4534-b52f-1f0279acdadb@17dfb",
+        "52908624-4153-4534-b52f-1f0279acdadb@48a86",
+        "52908624-4153-4534-b52f-1f0279acdadb@58439",
+        "52908624-4153-4534-b52f-1f0279acdadb@c49d4"
+      ],
+      "scenes": [
+        "52908624-4153-4534-b52f-1f0279acdadb@ce0e9"
+      ]
+    }
+  }
+}

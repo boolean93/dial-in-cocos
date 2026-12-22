@@ -1,0 +1,93 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "f2245b19-995a-4454-ba7e-b1eaa8136888",
+  "files": [],
+  "subMetas": {
+    "e2349": {
+      "importer": "gltf-mesh",
+      "uuid": "f2245b19-995a-4454-ba7e-b1eaa8136888@e2349",
+      "displayName": "",
+      "id": "e2349",
+      "name": "Mesh.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 14400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "139ae": {
+      "importer": "gltf-material",
+      "uuid": "f2245b19-995a-4454-ba7e-b1eaa8136888@139ae",
+      "displayName": "",
+      "id": "139ae",
+      "name": "CeramicCream.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ab80": {
+      "importer": "gltf-scene",
+      "uuid": "f2245b19-995a-4454-ba7e-b1eaa8136888@7ab80",
+      "displayName": "",
+      "id": "7ab80",
+      "name": "dosing_boat.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f2245b19-995a-4454-ba7e-b1eaa8136888@e2349"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f2245b19-995a-4454-ba7e-b1eaa8136888@139ae"
+      ],
+      "scenes": [
+        "f2245b19-995a-4454-ba7e-b1eaa8136888@7ab80"
+      ]
+    }
+  }
+}

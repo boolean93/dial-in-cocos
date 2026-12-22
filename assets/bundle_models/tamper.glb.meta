@@ -1,0 +1,165 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f",
+  "files": [],
+  "subMetas": {
+    "ad40b": {
+      "importer": "gltf-mesh",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@ad40b",
+      "displayName": "",
+      "id": "ad40b",
+      "name": "TamperBase.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 768
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49b7c": {
+      "importer": "gltf-mesh",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@49b7c",
+      "displayName": "",
+      "id": "49b7c",
+      "name": "柱体.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 572
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "50d46": {
+      "importer": "gltf-mesh",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@50d46",
+      "displayName": "",
+      "id": "50d46",
+      "name": "TamperHandle.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 1008
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "38e4c": {
+      "importer": "gltf-material",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@38e4c",
+      "displayName": "",
+      "id": "38e4c",
+      "name": "Chrome.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "112ae": {
+      "importer": "gltf-material",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@112ae",
+      "displayName": "",
+      "id": "112ae",
+      "name": "BrushedBrass.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "588b8": {
+      "importer": "gltf-material",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@588b8",
+      "displayName": "",
+      "id": "588b8",
+      "name": "Walnut.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49d46": {
+      "importer": "gltf-scene",
+      "uuid": "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@49d46",
+      "displayName": "",
+      "id": "49d46",
+      "name": "tamper.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@ad40b",
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@49b7c",
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@50d46"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@38e4c",
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@112ae",
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@588b8"
+      ],
+      "scenes": [
+        "5fd694fe-b822-4eb3-81f0-fd7fd4310f6f@49d46"
+      ]
+    }
+  }
+}

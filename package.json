@@ -1,0 +1,10 @@
+{
+  "name": "dial-in-cocos",
+  "uuid": "c4f1d2a0-7b98-4e65-a1b2-93847560abcd",
+  "version": "1.0.0",
+  "description": "DIAL IN 3D · 微信小游戏竖屏版 (Cocos Creator 3.8 + TypeScript)",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "dependencies": {}
+}

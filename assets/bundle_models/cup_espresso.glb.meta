@@ -1,0 +1,148 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3",
+  "files": [],
+  "subMetas": {
+    "58041": {
+      "importer": "gltf-mesh",
+      "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@58041",
+      "displayName": "",
+      "id": "58041",
+      "name": "环体.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 1152
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1863b": {
+      "importer": "gltf-mesh",
+      "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@1863b",
+      "displayName": "",
+      "id": "1863b",
+      "name": "EspressoGlass.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1280
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49b7c": {
+      "importer": "gltf-mesh",
+      "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@49b7c",
+      "displayName": "",
+      "id": "49b7c",
+      "name": "柱体.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a2c95": {
+      "importer": "gltf-material",
+      "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@a2c95",
+      "displayName": "",
+      "id": "a2c95",
+      "name": "ClearGlass.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "588b8": {
+      "importer": "gltf-material",
+      "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@588b8",
+      "displayName": "",
+      "id": "588b8",
+      "name": "Walnut.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b5ab": {
+      "importer": "gltf-scene",
+      "uuid": "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@5b5ab",
+      "displayName": "",
+      "id": "5b5ab",
+      "name": "cup_espresso.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@1863b",
+        "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@58041",
+        "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@49b7c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@a2c95",
+        "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@588b8"
+      ],
+      "scenes": [
+        "fe3b96c8-743d-4401-af11-c11b7eb4ccc3@5b5ab"
+      ]
+    }
+  }
+}

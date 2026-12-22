@@ -1,0 +1,1622 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda",
+  "files": [],
+  "subMetas": {
+    "13852": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@13852",
+      "displayName": "",
+      "id": "13852",
+      "name": "柱体.028.mesh",
+      "userData": {
+        "gltfIndex": 47,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "26657": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@26657",
+      "displayName": "",
+      "id": "26657",
+      "name": "立方体.014.mesh",
+      "userData": {
+        "gltfIndex": 44,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43269": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@43269",
+      "displayName": "",
+      "id": "43269",
+      "name": "柱体.006.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45358": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@45358",
+      "displayName": "",
+      "id": "45358",
+      "name": "柱体.032.mesh",
+      "userData": {
+        "gltfIndex": 51,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55569": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@55569",
+      "displayName": "",
+      "id": "55569",
+      "name": "柱体.055.mesh",
+      "userData": {
+        "gltfIndex": 76,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55733": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@55733",
+      "displayName": "",
+      "id": "55733",
+      "name": "柱体.052.mesh",
+      "userData": {
+        "gltfIndex": 73,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "59183": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@59183",
+      "displayName": "",
+      "id": "59183",
+      "name": "柱体.036.mesh",
+      "userData": {
+        "gltfIndex": 55,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74516": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@74516",
+      "displayName": "",
+      "id": "74516",
+      "name": "柱体.012.mesh",
+      "userData": {
+        "gltfIndex": 25,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81124": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@81124",
+      "displayName": "",
+      "id": "81124",
+      "name": "立方体.007.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "95362": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@95362",
+      "displayName": "",
+      "id": "95362",
+      "name": "立方体.011.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49b7c": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@49b7c",
+      "displayName": "",
+      "id": "49b7c",
+      "name": "柱体.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f532": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@1f532",
+      "displayName": "",
+      "id": "1f532",
+      "name": "柱体.001.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "abaae": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@abaae",
+      "displayName": "",
+      "id": "abaae",
+      "name": "柱体.002.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d07e": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@9d07e",
+      "displayName": "",
+      "id": "9d07e",
+      "name": "柱体.003.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e10e4": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e10e4",
+      "displayName": "",
+      "id": "e10e4",
+      "name": "立方体.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07d75": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@07d75",
+      "displayName": "",
+      "id": "07d75",
+      "name": "立方体.001.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6af8": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e6af8",
+      "displayName": "",
+      "id": "e6af8",
+      "name": "立方体.002.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fa0d6": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@fa0d6",
+      "displayName": "",
+      "id": "fa0d6",
+      "name": "立方体.003.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe48d": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@fe48d",
+      "displayName": "",
+      "id": "fe48d",
+      "name": "立方体.004.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b587": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@5b587",
+      "displayName": "",
+      "id": "5b587",
+      "name": "立方体.005.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0360f": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0360f",
+      "displayName": "",
+      "id": "0360f",
+      "name": "立方体.006.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "769bf": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@769bf",
+      "displayName": "",
+      "id": "769bf",
+      "name": "立方体.008.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ddab0": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@ddab0",
+      "displayName": "",
+      "id": "ddab0",
+      "name": "Chute_Conical.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0f76c": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0f76c",
+      "displayName": "",
+      "id": "0f76c",
+      "name": "立方体.009.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4e0b5": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@4e0b5",
+      "displayName": "",
+      "id": "4e0b5",
+      "name": "立方体.010.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9688c": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@9688c",
+      "displayName": "",
+      "id": "9688c",
+      "name": "柱体.004.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ffe37": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@ffe37",
+      "displayName": "",
+      "id": "ffe37",
+      "name": "柱体.005.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9fea3": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@9fea3",
+      "displayName": "",
+      "id": "9fea3",
+      "name": "柱体.007.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0f48f": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0f48f",
+      "displayName": "",
+      "id": "0f48f",
+      "name": "柱体.008.mesh",
+      "userData": {
+        "gltfIndex": 21,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fefa": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@2fefa",
+      "displayName": "",
+      "id": "2fefa",
+      "name": "柱体.009.mesh",
+      "userData": {
+        "gltfIndex": 22,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "83fee": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@83fee",
+      "displayName": "",
+      "id": "83fee",
+      "name": "柱体.010.mesh",
+      "userData": {
+        "gltfIndex": 23,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9a0f": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e9a0f",
+      "displayName": "",
+      "id": "e9a0f",
+      "name": "柱体.011.mesh",
+      "userData": {
+        "gltfIndex": 24,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8481": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e8481",
+      "displayName": "",
+      "id": "e8481",
+      "name": "柱体.013.mesh",
+      "userData": {
+        "gltfIndex": 26,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "998d8": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@998d8",
+      "displayName": "",
+      "id": "998d8",
+      "name": "柱体.014.mesh",
+      "userData": {
+        "gltfIndex": 27,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "84a62": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@84a62",
+      "displayName": "",
+      "id": "84a62",
+      "name": "柱体.015.mesh",
+      "userData": {
+        "gltfIndex": 28,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8010": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@b8010",
+      "displayName": "",
+      "id": "b8010",
+      "name": "柱体.016.mesh",
+      "userData": {
+        "gltfIndex": 29,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "697bd": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@697bd",
+      "displayName": "",
+      "id": "697bd",
+      "name": "柱体.017.mesh",
+      "userData": {
+        "gltfIndex": 30,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c260c": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@c260c",
+      "displayName": "",
+      "id": "c260c",
+      "name": "柱体.018.mesh",
+      "userData": {
+        "gltfIndex": 31,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d19a1": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@d19a1",
+      "displayName": "",
+      "id": "d19a1",
+      "name": "柱体.019.mesh",
+      "userData": {
+        "gltfIndex": 32,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c6f2": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@3c6f2",
+      "displayName": "",
+      "id": "3c6f2",
+      "name": "Funnel_Conical_Cup.mesh",
+      "userData": {
+        "gltfIndex": 33,
+        "triangleCount": 1152
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88ee1": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@88ee1",
+      "displayName": "",
+      "id": "88ee1",
+      "name": "Funnel_Conical_Cone.mesh",
+      "userData": {
+        "gltfIndex": 34,
+        "triangleCount": 448
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48b80": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@48b80",
+      "displayName": "",
+      "id": "48b80",
+      "name": "柱体.020.mesh",
+      "userData": {
+        "gltfIndex": 35,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe182": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@fe182",
+      "displayName": "",
+      "id": "fe182",
+      "name": "柱体.021.mesh",
+      "userData": {
+        "gltfIndex": 36,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97a35": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@97a35",
+      "displayName": "",
+      "id": "97a35",
+      "name": "柱体.022.mesh",
+      "userData": {
+        "gltfIndex": 37,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4119b": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@4119b",
+      "displayName": "",
+      "id": "4119b",
+      "name": "柱体.023.mesh",
+      "userData": {
+        "gltfIndex": 38,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eab11": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@eab11",
+      "displayName": "",
+      "id": "eab11",
+      "name": "柱体.024.mesh",
+      "userData": {
+        "gltfIndex": 39,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b045f": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@b045f",
+      "displayName": "",
+      "id": "b045f",
+      "name": "柱体.025.mesh",
+      "userData": {
+        "gltfIndex": 40,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ff7bf": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@ff7bf",
+      "displayName": "",
+      "id": "ff7bf",
+      "name": "Chute_Flat.mesh",
+      "userData": {
+        "gltfIndex": 41,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "39a7f": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@39a7f",
+      "displayName": "",
+      "id": "39a7f",
+      "name": "立方体.012.mesh",
+      "userData": {
+        "gltfIndex": 42,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0c074": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0c074",
+      "displayName": "",
+      "id": "0c074",
+      "name": "立方体.013.mesh",
+      "userData": {
+        "gltfIndex": 43,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0ff21": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0ff21",
+      "displayName": "",
+      "id": "0ff21",
+      "name": "柱体.026.mesh",
+      "userData": {
+        "gltfIndex": 45,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81a1d": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@81a1d",
+      "displayName": "",
+      "id": "81a1d",
+      "name": "柱体.027.mesh",
+      "userData": {
+        "gltfIndex": 46,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a1083": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@a1083",
+      "displayName": "",
+      "id": "a1083",
+      "name": "柱体.029.mesh",
+      "userData": {
+        "gltfIndex": 48,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "01208": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@01208",
+      "displayName": "",
+      "id": "01208",
+      "name": "柱体.030.mesh",
+      "userData": {
+        "gltfIndex": 49,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "93d24": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@93d24",
+      "displayName": "",
+      "id": "93d24",
+      "name": "柱体.031.mesh",
+      "userData": {
+        "gltfIndex": 50,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9999": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e9999",
+      "displayName": "",
+      "id": "e9999",
+      "name": "柱体.033.mesh",
+      "userData": {
+        "gltfIndex": 52,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5a304": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@5a304",
+      "displayName": "",
+      "id": "5a304",
+      "name": "柱体.034.mesh",
+      "userData": {
+        "gltfIndex": 53,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2e68": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@b2e68",
+      "displayName": "",
+      "id": "b2e68",
+      "name": "柱体.035.mesh",
+      "userData": {
+        "gltfIndex": 54,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7ef8": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e7ef8",
+      "displayName": "",
+      "id": "e7ef8",
+      "name": "柱体.037.mesh",
+      "userData": {
+        "gltfIndex": 56,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7734d": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@7734d",
+      "displayName": "",
+      "id": "7734d",
+      "name": "柱体.038.mesh",
+      "userData": {
+        "gltfIndex": 57,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f127": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@5f127",
+      "displayName": "",
+      "id": "5f127",
+      "name": "柱体.039.mesh",
+      "userData": {
+        "gltfIndex": 58,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1510d": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@1510d",
+      "displayName": "",
+      "id": "1510d",
+      "name": "柱体.040.mesh",
+      "userData": {
+        "gltfIndex": 59,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "91d79": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@91d79",
+      "displayName": "",
+      "id": "91d79",
+      "name": "柱体.041.mesh",
+      "userData": {
+        "gltfIndex": 60,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "572e2": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@572e2",
+      "displayName": "",
+      "id": "572e2",
+      "name": "Funnel_Flat_Cup.mesh",
+      "userData": {
+        "gltfIndex": 61,
+        "triangleCount": 1152
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0ab9": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@c0ab9",
+      "displayName": "",
+      "id": "c0ab9",
+      "name": "Funnel_Flat_Cone.mesh",
+      "userData": {
+        "gltfIndex": 62,
+        "triangleCount": 448
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9658c": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@9658c",
+      "displayName": "",
+      "id": "9658c",
+      "name": "柱体.042.mesh",
+      "userData": {
+        "gltfIndex": 63,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7bd2": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e7bd2",
+      "displayName": "",
+      "id": "e7bd2",
+      "name": "柱体.043.mesh",
+      "userData": {
+        "gltfIndex": 64,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf6e3": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@cf6e3",
+      "displayName": "",
+      "id": "cf6e3",
+      "name": "柱体.044.mesh",
+      "userData": {
+        "gltfIndex": 65,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0ee74": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0ee74",
+      "displayName": "",
+      "id": "0ee74",
+      "name": "柱体.045.mesh",
+      "userData": {
+        "gltfIndex": 66,
+        "triangleCount": 380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9c86e": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@9c86e",
+      "displayName": "",
+      "id": "9c86e",
+      "name": "柱体.046.mesh",
+      "userData": {
+        "gltfIndex": 67,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7b0f": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@e7b0f",
+      "displayName": "",
+      "id": "e7b0f",
+      "name": "柱体.047.mesh",
+      "userData": {
+        "gltfIndex": 68,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aebf4": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@aebf4",
+      "displayName": "",
+      "id": "aebf4",
+      "name": "柱体.048.mesh",
+      "userData": {
+        "gltfIndex": 69,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c6623": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@c6623",
+      "displayName": "",
+      "id": "c6623",
+      "name": "柱体.049.mesh",
+      "userData": {
+        "gltfIndex": 70,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2b880": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@2b880",
+      "displayName": "",
+      "id": "2b880",
+      "name": "柱体.050.mesh",
+      "userData": {
+        "gltfIndex": 71,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72afb": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@72afb",
+      "displayName": "",
+      "id": "72afb",
+      "name": "柱体.051.mesh",
+      "userData": {
+        "gltfIndex": 72,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ab7b7": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@ab7b7",
+      "displayName": "",
+      "id": "ab7b7",
+      "name": "柱体.053.mesh",
+      "userData": {
+        "gltfIndex": 74,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0d7db": {
+      "importer": "gltf-mesh",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0d7db",
+      "displayName": "",
+      "id": "0d7db",
+      "name": "柱体.054.mesh",
+      "userData": {
+        "gltfIndex": 75,
+        "triangleCount": 332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c12f": {
+      "importer": "gltf-material",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@3c12f",
+      "displayName": "",
+      "id": "3c12f",
+      "name": "Rubber.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88aec": {
+      "importer": "gltf-material",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@88aec",
+      "displayName": "",
+      "id": "88aec",
+      "name": "SilverAlu.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9bd5d": {
+      "importer": "gltf-material",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@9bd5d",
+      "displayName": "",
+      "id": "9bd5d",
+      "name": "SilverReveal.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e330": {
+      "importer": "gltf-material",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@0e330",
+      "displayName": "",
+      "id": "0e330",
+      "name": "SilverLid.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "38e4c": {
+      "importer": "gltf-material",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@38e4c",
+      "displayName": "",
+      "id": "38e4c",
+      "name": "Chrome.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6f942": {
+      "importer": "gltf-material",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@6f942",
+      "displayName": "",
+      "id": "6f942",
+      "name": "BrushedSteel.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eec99": {
+      "importer": "gltf-scene",
+      "uuid": "18106917-0f4d-4686-84c6-c00c464dbbda@eec99",
+      "displayName": "",
+      "id": "eec99",
+      "name": "grinder.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "18106917-0f4d-4686-84c6-c00c464dbbda@49b7c",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@1f532",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@abaae",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@9d07e",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e10e4",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@07d75",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e6af8",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@fa0d6",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@fe48d",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@5b587",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0360f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@81124",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@769bf",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@ddab0",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0f76c",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@4e0b5",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@95362",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@9688c",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@ffe37",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@43269",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@9fea3",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0f48f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@2fefa",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@83fee",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e9a0f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@74516",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e8481",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@998d8",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@84a62",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@b8010",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@697bd",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@c260c",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@d19a1",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@3c6f2",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@88ee1",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@48b80",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@fe182",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@97a35",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@4119b",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@eab11",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@b045f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@ff7bf",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@39a7f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0c074",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@26657",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0ff21",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@81a1d",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@13852",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@a1083",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@01208",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@93d24",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@45358",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e9999",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@5a304",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@b2e68",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@59183",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e7ef8",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@7734d",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@5f127",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@1510d",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@91d79",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@572e2",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@c0ab9",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@9658c",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e7bd2",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@cf6e3",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0ee74",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@9c86e",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@e7b0f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@aebf4",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@c6623",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@2b880",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@72afb",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@55733",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@ab7b7",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0d7db",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@55569"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "18106917-0f4d-4686-84c6-c00c464dbbda@3c12f",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@88aec",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@9bd5d",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@0e330",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@38e4c",
+        "18106917-0f4d-4686-84c6-c00c464dbbda@6f942"
+      ],
+      "scenes": [
+        "18106917-0f4d-4686-84c6-c00c464dbbda@eec99"
+      ]
+    }
+  }
+}

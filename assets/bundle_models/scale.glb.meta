@@ -1,0 +1,444 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "1fe57efa-08fb-4168-9258-655492060cb5",
+  "files": [],
+  "subMetas": {
+    "16117": {
+      "importer": "gltf-material",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@16117",
+      "displayName": "",
+      "id": "16117",
+      "name": "DarkPCB.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43269": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@43269",
+      "displayName": "",
+      "id": "43269",
+      "name": "柱体.006.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4e5e6": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@4e5e6",
+      "displayName": "",
+      "id": "4e5e6",
+      "name": "BookooInnerCore.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1036
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f70d": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@4f70d",
+      "displayName": "",
+      "id": "4f70d",
+      "name": "BookooInnerRim.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 1036
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c398": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@8c398",
+      "displayName": "",
+      "id": "8c398",
+      "name": "BookooOuterShell.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 1628
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b6e70": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@b6e70",
+      "displayName": "",
+      "id": "b6e70",
+      "name": "BookooTopGlass.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 716
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49b7c": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@49b7c",
+      "displayName": "",
+      "id": "49b7c",
+      "name": "柱体.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f532": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@1f532",
+      "displayName": "",
+      "id": "1f532",
+      "name": "柱体.001.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "abaae": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@abaae",
+      "displayName": "",
+      "id": "abaae",
+      "name": "柱体.002.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d07e": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@9d07e",
+      "displayName": "",
+      "id": "9d07e",
+      "name": "柱体.003.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9688c": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@9688c",
+      "displayName": "",
+      "id": "9688c",
+      "name": "柱体.004.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ffe37": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@ffe37",
+      "displayName": "",
+      "id": "ffe37",
+      "name": "柱体.005.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e10e4": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@e10e4",
+      "displayName": "",
+      "id": "e10e4",
+      "name": "立方体.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9fea3": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@9fea3",
+      "displayName": "",
+      "id": "9fea3",
+      "name": "柱体.007.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0f48f": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@0f48f",
+      "displayName": "",
+      "id": "0f48f",
+      "name": "柱体.008.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fefa": {
+      "importer": "gltf-mesh",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@2fefa",
+      "displayName": "",
+      "id": "2fefa",
+      "name": "柱体.009.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3fb38": {
+      "importer": "gltf-material",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@3fb38",
+      "displayName": "",
+      "id": "3fb38",
+      "name": "DarkAnodized.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00185": {
+      "importer": "gltf-material",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@00185",
+      "displayName": "",
+      "id": "00185",
+      "name": "ClearPCShell.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "33d80": {
+      "importer": "gltf-material",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@33d80",
+      "displayName": "",
+      "id": "33d80",
+      "name": "GlossBlackGlass.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c12f": {
+      "importer": "gltf-material",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@3c12f",
+      "displayName": "",
+      "id": "3c12f",
+      "name": "Rubber.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6f942": {
+      "importer": "gltf-material",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@6f942",
+      "displayName": "",
+      "id": "6f942",
+      "name": "BrushedSteel.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7c09": {
+      "importer": "gltf-scene",
+      "uuid": "1fe57efa-08fb-4168-9258-655492060cb5@e7c09",
+      "displayName": "",
+      "id": "e7c09",
+      "name": "scale.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1fe57efa-08fb-4168-9258-655492060cb5@4e5e6",
+        "1fe57efa-08fb-4168-9258-655492060cb5@4f70d",
+        "1fe57efa-08fb-4168-9258-655492060cb5@8c398",
+        "1fe57efa-08fb-4168-9258-655492060cb5@b6e70",
+        "1fe57efa-08fb-4168-9258-655492060cb5@49b7c",
+        "1fe57efa-08fb-4168-9258-655492060cb5@1f532",
+        "1fe57efa-08fb-4168-9258-655492060cb5@abaae",
+        "1fe57efa-08fb-4168-9258-655492060cb5@9d07e",
+        "1fe57efa-08fb-4168-9258-655492060cb5@9688c",
+        "1fe57efa-08fb-4168-9258-655492060cb5@ffe37",
+        "1fe57efa-08fb-4168-9258-655492060cb5@e10e4",
+        "1fe57efa-08fb-4168-9258-655492060cb5@43269",
+        "1fe57efa-08fb-4168-9258-655492060cb5@9fea3",
+        "1fe57efa-08fb-4168-9258-655492060cb5@0f48f",
+        "1fe57efa-08fb-4168-9258-655492060cb5@2fefa"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1fe57efa-08fb-4168-9258-655492060cb5@16117",
+        "1fe57efa-08fb-4168-9258-655492060cb5@3fb38",
+        "1fe57efa-08fb-4168-9258-655492060cb5@00185",
+        "1fe57efa-08fb-4168-9258-655492060cb5@33d80",
+        "1fe57efa-08fb-4168-9258-655492060cb5@3c12f",
+        "1fe57efa-08fb-4168-9258-655492060cb5@6f942"
+      ],
+      "scenes": [
+        "1fe57efa-08fb-4168-9258-655492060cb5@e7c09"
+      ]
+    }
+  }
+}
